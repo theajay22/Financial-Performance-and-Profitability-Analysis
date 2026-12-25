@@ -37,3 +37,11 @@ An interactive Power BI dashboard developed to analyze business financial perfor
 
 ## Author
 Ajay Jakkapalli
+
+## Dashboard Preview
+
+### 1. Financial Performance Overview
+![Financial Performance Overview](Financial-Performance-Analysis/Screenshots/executive-overview.png)
+
+### 2. Business Insights & Strategic Recommendations
+![Business Insights](Financial-Performance-Analysis/Screenshots/business-insights.png)
