@@ -41,7 +41,7 @@ Ajay Jakkapalli
 ## Dashboard Preview
 
 ### 1. Financial Performance Overview
-![Financial Performance Overview](Financial-Performance-Analysis/Screenshots/executive-overview.png)
+![Financial Performance Overview](Financial-Performance-Analysis/Screenshots/Executive%20Overview.png)
 
 ### 2. Business Insights & Strategic Recommendations
-![Business Insights](Financial-Performance-Analysis/Screenshots/business-insights.png)
+![Business Insights](Financial-Performance-Analysis/Screenshots/Business%20Insights.png)
